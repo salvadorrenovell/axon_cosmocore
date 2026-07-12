@@ -8,14 +8,27 @@
 
 ---
 
-## 🌍 Mission: Science for Everyone
-**Axon Cosmocore** is a "gift to humanity" designed to democratize access to high-level cosmological research tools. 
+## Mission: Science for Everyone
+**Axon Cosmocore** is designed to democratize access to high-level cosmological research tools. 
 
 Traditionally, professional cosmology software (like CosmoMC or Cobaya) requires advanced programming skills and runs on command-line interfaces, creating a barrier for students and researchers in developing regions. **Axon bridges this gap.** It wraps the **exact same physical engines** used by international collaborations (Planck, DES, SDSS) in a modern, user-friendly Graphical User Interface (GUI).
 
 It is built to be **Offline-First**, ensuring that researchers with limited or unstable internet access can perform full Bayesian analysis and parameter estimation without dependencies on cloud services.
 
-## ✨ Key Features
+## About this project
+
+Axon Cosmocore is a research software prototype developed through AI-augmented orchestration methodology. I designed the architecture, validated the physical implementations against published literature, and produced the user interfaces via multi-model AI comparison with empirical validation. The codebase (~2000 lines Python) integrates CAMB, emcee, and dynesty into a dual-interface GUI with multi-language support.
+
+It is a working prototype, not a production-grade tool. I open-sourced it to make my methodology public and to invite collaboration from researchers interested in AI-augmented scientific software development.
+
+Methodology
+
+Architecture and design: by the author
+Implementation: AI-orchestrated (Claude, codex, trae.ia...) with empirical validation against primary literature
+Validation: against published CAMB examples and Planck/DES data formats
+Status: prototype. Issues and limitations are documented in the Issues tab.
+
+## Key Features
 
 ### 1. Research-Grade Physics Engine
 *   **CAMB (Code for Anisotropies in the Microwave Background):** The gold standard for Boltzmann solvers.
@@ -41,7 +54,7 @@ Fully localized interface and documentation in **7 Languages**:
 *   🇨🇳 中文 (Chinese)
 *   🇸🇦 العربية (Arabic)
 
-## 🚀 Installation
+##  Installation
 
 ### Windows (Recommended)
 We provide a "One-Click" installer for Windows users:
@@ -70,22 +83,22 @@ We provide a "One-Click" installer for Windows users:
     python run_gui.py
     ```
 
-## 📊 Data & Models
+##  Data & Models
 Axon comes pre-loaded with modern datasets:
 *   **Supernovae Ia:** Pantheon+ Analysis.
 *   **BAO (Baryon Acoustic Oscillations):** SDSS / DESI / BOSS.
 *   **Models:** $\Lambda$CDM, wCDM (CPL parametrization for Dark Energy).
 
-## 📄 Documentation
+##  Documentation
 Comprehensive PDF manuals are generated in the `docs/` folder for all supported languages, covering:
 *   Theoretical background.
 *   Step-by-step analysis guide.
 *   Interpretation of Triangle Plots and Constraints.
 
-## 🤝 Contributing
+##  Contributing
 This project is open-source under the **MIT License**. We welcome contributions from students, educators, and researchers worldwide.
 
 ---
 *"The universe is not only stranger than we suppose, but stranger than we can suppose."* - J.B.S. Haldane
 
-**Developed with ❤️ by Salvador Renovell Jimenez**
+**Developed by Salvador Renovell Jimenez**
