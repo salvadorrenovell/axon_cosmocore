@@ -1,0 +1,73 @@
+# AXON COSMOCORE — Plantilla de datos SNIa v5
+# Formato compatible con Pantheon+ (Brout+2022 ApJ 938 110)
+#
+# Columnas mínimas requeridas:
+#   zHD       : redshift heliocéntrico (CMB frame corregido)
+#   MU_SH0ES  : módulo de distancia observado (mag) — referenciado a SH0ES H0
+#   MU_ERR    : incertidumbre total en módulo de distancia (1-sigma, mag)
+#
+# Columnas opcionales (mejoran el análisis):
+#   survey    : nombre del survey (para identificación y cuts)
+#   VPEC      : velocidad peculiar (km/s) — para correcciones adicionales
+#   CID       : identificador de la SN
+#   RA, DEC   : coordenadas ecuatoriales (grados)
+#   x1        : parámetro de forma de la curva de luz (SALT2)
+#   c         : color de la curva de luz (SALT2)
+#   logMass   : log10 de la masa estelar del host (M_sol)
+#
+# Covarianza completa (para cov_mode='full'):
+#   Fichero separado .npy, .npz o .cov — matriz NxN donde N = número de SNIa
+#   Cargado automáticamente si cov_file se especifica en PantheonLikelihood
+#
+# Para usar con AXON:
+#   from axon.likelihoods.snia import PantheonLikelihood
+#   like = PantheonLikelihood(cov_mode='full',
+#                             data_file='data/mi_snia.csv',
+#                             cov_file='data/mi_snia_cov.npy')
+#
+# Fuentes de datos reales recomendadas para publicación:
+#   Pantheon+:  https://github.com/PantheonPlusSH0ES/DataRelease
+#   Union 3.0:  https://supernova.lbl.gov/Union/
+#   DES-SN5YR:  https://github.com/des-science/DES-SN5YR
+#
+# ─────────────────────────────────────────────────────────────────────────────
+# DATOS DE EJEMPLO — sustituir con datos reales para publicación
+# ─────────────────────────────────────────────────────────────────────────────
+zHD,MU_SH0ES,MU_ERR,survey,x1,c,logMass
+0.0100,33.062,0.180,LowZ,0.21,-0.04,10.1
+0.0150,33.871,0.162,LowZ,-0.15,0.02,10.8
+0.0200,34.388,0.155,LowZ,0.54,-0.06,9.7
+0.0300,35.131,0.148,LowZ,-0.32,0.08,11.2
+0.0400,35.762,0.140,LowZ,0.18,-0.03,10.5
+0.0500,36.256,0.135,Foundation,-0.45,0.05,10.9
+0.0700,37.020,0.128,Foundation,0.67,-0.07,9.4
+0.0900,37.588,0.121,Foundation,-0.22,0.01,10.7
+0.1200,38.180,0.115,Foundation,0.41,-0.05,11.0
+0.1500,38.642,0.112,CfA4,-0.33,0.06,10.3
+0.2000,39.247,0.107,CfA4,0.28,-0.04,10.8
+0.2500,39.721,0.104,CfA4,-0.18,0.02,11.1
+0.3000,40.139,0.101,PS1,0.52,-0.06,9.9
+0.3500,40.509,0.098,PS1,-0.41,0.07,10.6
+0.4000,40.857,0.095,PS1,0.19,-0.03,10.4
+0.4500,41.168,0.093,DES,-0.27,0.04,11.3
+0.5000,41.460,0.091,DES,0.63,-0.08,9.6
+0.5500,41.732,0.090,DES,-0.14,0.01,10.9
+0.6000,41.988,0.090,DES,0.35,-0.05,10.2
+0.6500,42.226,0.090,DES,-0.48,0.09,11.0
+0.7000,42.456,0.090,HST,0.22,-0.03,10.7
+0.7500,42.669,0.090,HST,-0.31,0.05,10.5
+0.8000,42.876,0.091,HST,0.57,-0.07,9.8
+0.8500,43.070,0.092,HST,-0.19,0.02,11.1
+0.9000,43.253,0.093,HST,0.44,-0.06,10.4
+0.9500,43.430,0.094,HST,-0.26,0.04,10.8
+1.0000,43.601,0.096,HST,0.31,-0.04,10.6
+1.1000,43.912,0.100,HST,-0.37,0.06,11.2
+1.2000,44.193,0.105,HST,0.48,-0.07,9.9
+1.3000,44.453,0.111,HST,-0.23,0.03,10.7
+1.4000,44.694,0.118,HST,0.39,-0.05,10.3
+1.5000,44.920,0.126,HST,-0.44,0.08,11.0
+# ─────────────────────────────────────────────────────────────────────────────
+# ZONA DE DATOS PROPIOS — añadir tus SNIa aquí
+# Columnas mínimas: zHD, MU_SH0ES, MU_ERR
+# ─────────────────────────────────────────────────────────────────────────────
+#0.XXXX,XX.XXX,X.XXX,MiSurvey,0.00,0.00,10.0

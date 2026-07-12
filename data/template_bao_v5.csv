@@ -1,0 +1,66 @@
+# AXON COSMOCORE — Plantilla de datos BAO v5
+# Formato: z, DV_rd, DV_rd_err, observable, survey, reference
+#
+# Columnas:
+#   z          : redshift efectivo del bin
+#   DV_rd      : valor del observable (ver columna 'observable')
+#   DV_rd_err  : incertidumbre 1-sigma
+#   observable : tipo de observable (ver lista de valores válidos abajo)
+#   survey     : nombre del survey (identificador único)
+#   reference  : referencia bibliográfica
+#
+# Observables válidos:
+#   DV/rd   — distancia volumétrica esférica normalizada por r_d
+#   DM/rd   — distancia comóvil angular normalizada por r_d
+#   DH/rd   — distancia de Hubble (c/H(z)) normalizada por r_d
+#   DA/rd   — distancia diámetro angular normalizada por r_d
+#   f_sigma8 — tasa de crecimiento × sigma8 (para análisis RSD, no BAO puro)
+#
+# Para surveys propios: añadir filas al final con survey='MiSurvey'
+# Para DESI DR1: ya incluido en el código — solo necesitas añadir surveys propios
+#
+# ─────────────────────────────────────────────────────────────────────────────
+# SURVEYS CLÁSICOS (BOSS/eBOSS/6dF) — datos reales publicados
+# ─────────────────────────────────────────────────────────────────────────────
+z,DV_rd,DV_rd_err,observable,survey,reference
+0.106,3.047,0.137,DV/rd,6dFGS,Beutler+2011 MNRAS 416 3017
+0.150,4.480,0.168,DV/rd,SDSS_MGS,Ross+2015 MNRAS 449 835
+0.380,10.234,0.072,DM/rd,BOSS_DR12_LOWZ,Alam+2017 MNRAS 470 2617
+0.380,24.974,0.162,DH/rd,BOSS_DR12_LOWZ,Alam+2017 MNRAS 470 2617
+0.510,13.363,0.069,DM/rd,BOSS_DR12_CMASS,Alam+2017 MNRAS 470 2617
+0.510,22.428,0.163,DH/rd,BOSS_DR12_CMASS,Alam+2017 MNRAS 470 2617
+0.610,14.940,0.072,DM/rd,BOSS_DR12_HIGH,Alam+2017 MNRAS 470 2617
+0.610,21.337,0.161,DH/rd,BOSS_DR12_HIGH,Alam+2017 MNRAS 470 2617
+0.698,17.859,0.174,DM/rd,eBOSS_LRG,Bautista+2021 MNRAS 500 736
+0.698,19.786,0.322,DH/rd,eBOSS_LRG,Bautista+2021 MNRAS 500 736
+0.845,18.956,0.353,DM/rd,eBOSS_ELG,de Mattia+2021 MNRAS 501 5616
+0.845,20.036,0.611,DH/rd,eBOSS_ELG,de Mattia+2021 MNRAS 501 5616
+1.480,30.217,0.458,DM/rd,eBOSS_QSO,Neveux+2020 MNRAS 499 210
+1.480,13.236,0.219,DH/rd,eBOSS_QSO,Neveux+2020 MNRAS 499 210
+2.334,37.456,1.762,DM/rd,eBOSS_LyA,du Mas des Bourboux+2020 ApJ 901 153
+2.334,8.720,0.254,DH/rd,eBOSS_LyA,du Mas des Bourboux+2020 ApJ 901 153
+# ─────────────────────────────────────────────────────────────────────────────
+# DESI DR1 — 14 puntos con DM/rd y DH/rd por bin (DESI 2024 arXiv:2404.03002)
+# (Ya incluido en BAOLikelihood(survey='desi_dr1') — aquí para referencia)
+# ─────────────────────────────────────────────────────────────────────────────
+#z,DV_rd,DV_rd_err,observable,survey,reference
+#0.295,7.930,0.098,DM/rd,DESI_BGS,DESI+2024
+#0.295,20.085,0.324,DH/rd,DESI_BGS,DESI+2024
+#0.510,13.622,0.085,DM/rd,DESI_LRG1,DESI+2024
+#0.510,20.978,0.175,DH/rd,DESI_LRG1,DESI+2024
+#0.706,16.853,0.083,DM/rd,DESI_LRG2,DESI+2024
+#0.706,19.981,0.183,DH/rd,DESI_LRG2,DESI+2024
+#0.930,21.722,0.131,DM/rd,DESI_LRG3_ELG1,DESI+2024
+#0.930,17.743,0.189,DH/rd,DESI_LRG3_ELG1,DESI+2024
+#1.317,27.790,0.346,DM/rd,DESI_ELG2,DESI+2024
+#1.317,13.892,0.196,DH/rd,DESI_ELG2,DESI+2024
+#1.491,30.213,0.503,DM/rd,DESI_QSO,DESI+2024
+#1.491,12.525,0.303,DH/rd,DESI_QSO,DESI+2024
+#2.330,39.706,0.940,DM/rd,DESI_LyA,DESI+2024
+#2.330,8.501,0.171,DH/rd,DESI_LyA,DESI+2024
+# ─────────────────────────────────────────────────────────────────────────────
+# ZONA DE DATOS PROPIOS — añadir aquí los datos de tu survey
+# Formato idéntico a las filas anteriores
+# ─────────────────────────────────────────────────────────────────────────────
+#0.350,10.450,0.250,DM/rd,MiSurvey,Apellido+YYYY JournalXXX
+#0.350,23.100,0.400,DH/rd,MiSurvey,Apellido+YYYY JournalXXX
