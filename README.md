@@ -1,8 +1,10 @@
-# AXON CosmoCore
+![AXON CosmoCore](docs/brand/cosmocore.svg)
 
 **Explore cosmic expansion and fit cosmological models on your own computer.**
 
 [Español](README.es.md) · [Installation](docs/quickstart.md) · [Scientific scope](docs/validation.md) · [Contribute](CONTRIBUTING.md) · [MIT](LICENSE)
+
+[Scientific manual](docs/science.md) · [15-minute seminar](docs/seminar.ipynb) · [Exercise inputs](docs/cmb-demo/run.json)
 
 AXON connects a Python desktop interface to CAMB, emcee and dynesty. Start with a prediction, inspect the assumptions behind it, then decide which observations can test it. Once dependencies are installed, the example below runs locally without a network connection or an observational catalogue.
 
@@ -25,6 +27,16 @@ The **5.37%** difference is a prediction from two chosen models. Determining whi
 | Work with observations | Review [supernova and BAO assumptions](docs/validation.md#public) before fitting. The public BAO implementation can substitute unit errors. |
 | Inspect the implementation | [CAMB adapter](axon/core/boltzmann.py) · [parameter configuration](axon/config.py) · [sampling](axon/pipeline/runner.py) |
 | Reproduce or question a result | [Reporting checklist](CONTRIBUTING.md) · [Open an issue](https://github.com/salvadorrenovell/axon_cosmocore/issues/new/choose) |
+
+## Inside AXON Pro
+
+**Private 2.7 dev preview.** Where would a 12% increase in primordial power show up in the sky? In this CAMB run, the largest absolute TT difference occurs at ℓ = 523. Power at that multipole rises by **6.97%**.
+
+![AXON Pro showing CMB temperature power and the difference from the baseline](docs/screens/tt-EN.png)
+
+[Launcher](docs/screens/launch-EN.png) · [Primordial spectrum](docs/screens/pk-EN.png) · [TE cross-correlation](docs/screens/te-EN.png)
+
+The screenshot compares two theoretical predictions. [Recompute the spectra](examples/check_cmb.py) without installing Pro or work through the [seminar](docs/seminar.ipynb) with the exported tables. The Planck fit is a separate investigation.
 
 ## Which AXON am I using?
 
