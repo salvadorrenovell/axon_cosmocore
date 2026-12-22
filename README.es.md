@@ -1,8 +1,10 @@
-# AXON CosmoCore
+![AXON CosmoCore](docs/brand/cosmocore.svg)
 
 **Explora la expansión del universo y ajusta modelos cosmológicos desde tu ordenador.**
 
 [English](README.md) · [Instalación](docs/quickstart.md#es) · [Alcance científico](docs/validation.md#es) · [Colaborar](CONTRIBUTING.md#es) · [MIT](LICENSE)
+
+[Manual científico](docs/science.es.md) · [Seminario de 15 minutos](docs/seminar.es.ipynb) · [Datos del ejercicio](docs/cmb-demo/run.json)
 
 AXON conecta una interfaz de escritorio en Python con CAMB, emcee y dynesty. Puedes empezar por una predicción, revisar sus supuestos y decidir después qué observaciones permitirían contrastarla. Una vez instaladas las dependencias, el ejemplo funciona sin conexión y sin descargar catálogos.
 
@@ -25,6 +27,16 @@ La diferencia del **5,37 %** procede de los dos modelos elegidos. Para decidir c
 | Ajustar observaciones | Revisa [los supuestos de supernovas y BAO](docs/validation.md#es). La implementación pública de BAO puede sustituir incertidumbres por la unidad. |
 | Revisar el código | [Conexión con CAMB](axon/core/boltzmann.py) · [Configuración](axon/config.py) · [Muestreo](axon/pipeline/runner.py) |
 | Reproducir o cuestionar un resultado | [Qué registrar](CONTRIBUTING.md#es) · [Abrir una incidencia](https://github.com/salvadorrenovell/axon_cosmocore/issues/new/choose) |
+
+## AXON Pro en imágenes
+
+**Vista previa de la beta privada 2.7 dev.** ¿Dónde aparece en el cielo un aumento del 12 % en la potencia primordial? En esta ejecución de CAMB, el mayor cambio absoluto de TT se produce en ℓ = 523. Allí la potencia aumenta un **6,97 %**.
+
+![AXON Pro en español. Espectro de temperatura del fondo cósmico y diferencia respecto al modelo de referencia](docs/screens/tt-ES.png)
+
+[Inicio](docs/screens/launch-ES.png) · [Espectro primordial](docs/screens/pk-ES.png) · [Correlación TE](docs/screens/te-ES.png)
+
+La captura muestra dos predicciones teóricas. Puedes [recalcular los espectros](examples/check_cmb.py) sin instalar Pro o seguir el [seminario en español](docs/seminar.es.ipynb) con las tablas ya calculadas. El ajuste de Planck se estudia por separado.
 
 ## ¿Qué versión estoy usando?
 
