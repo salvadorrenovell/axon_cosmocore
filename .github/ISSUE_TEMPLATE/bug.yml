@@ -1,0 +1,31 @@
+name: "Software bug / Fallo de software"
+description: "Report a reproducible problem / Informar de un problema reproducible"
+body:
+  - type: textarea
+    id: environment
+    attributes:
+      label: "Environment / Entorno"
+      description: "Commit, OS, Python, dependencies, interface / Commit, sistema, Python, bibliotecas e interfaz"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: "Reproduction / Reproducción"
+      description: "Minimal public example or steps / Ejemplo público mínimo o pasos"
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: "Expected / Resultado esperado"
+      description: "Expected behaviour / Comportamiento esperado"
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: "Observed / Resultado observado"
+      description: "Remove private paths and sensitive information / Elimina rutas privadas e información sensible"
+    validations:
+      required: true
