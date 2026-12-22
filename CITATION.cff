@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Please cite AXON CosmoCore and report the exact Git commit, solver versions and data releases."
+title: AXON CosmoCore
+type: software
+authors:
+  - family-names: "Renovell Jimenez"
+    given-names: "Salvador"
+repository-code: "https://github.com/salvadorrenovell/axon_cosmocore"
+license: MIT
+keywords:
+  - cosmology
+  - Bayesian inference
+  - cosmological parameters

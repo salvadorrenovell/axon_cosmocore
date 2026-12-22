@@ -1,104 +1,37 @@
-# 🌌 AXON COSMOCORE v1.0.0
-### Advanced Cosmological Analysis & Parameter Estimation Platform
+# AXON CosmoCore
 
-[![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/downloads/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Status: Stable](https://img.shields.io/badge/Status-Stable-green.svg)]()
-[![Science: CAMB](https://img.shields.io/badge/Powered%20by-CAMB-orange.svg)](https://camb.info/)
+**Explore cosmic expansion and fit cosmological models on your own computer.**
 
----
+[Español](README.es.md) · [Installation](docs/quickstart.md) · [Scientific scope](docs/validation.md) · [Contribute](CONTRIBUTING.md) · [MIT](LICENSE)
 
-## Mission: Science for Everyone
-**Axon Cosmocore** is designed to democratize access to high-level cosmological research tools. 
+AXON connects a Python desktop interface to CAMB, emcee and dynesty. Start with a prediction, inspect the assumptions behind it, then decide which observations can test it. Once dependencies are installed, the example below runs locally without a network connection or an observational catalogue.
 
-Traditionally, professional cosmology software (like CosmoMC or Cobaya) requires advanced programming skills and runs on command-line interfaces, creating a barrier for students and researchers in developing regions. **Axon bridges this gap.** It wraps the **exact same physical engines** used by international collaborations (Planck, DES, SDSS) in a modern, user-friendly Graphical User Interface (GUI).
+## What changes if dark energy evolves differently?
 
-It is built to be **Offline-First**, ensuring that researchers with limited or unstable internet access can perform full Bayesian analysis and parameter estimation without dependencies on cloud services.
+Keep today's expansion rate and the physical matter densities fixed. Change the constant dark energy equation of state from **w = −1** to **w = −0.8**. Both models agree today. At redshift **z = 1**, they predict **120.67** and **127.15 km/s/Mpc**, respectively.
 
-## About this project
+![Fractional change in the expansion rate from z = 0 to 3, peaking near z = 0.75 and reaching 5.37% at z = 1](docs/expansion.svg)
 
-Axon Cosmocore is a research software prototype developed through AI-augmented orchestration methodology. I designed the architecture, validated the physical implementations against published literature, and produced the user interfaces via multi-model AI comparison with empirical validation. The codebase (~2000 lines Python) integrates CAMB, emcee, and dynesty into a dual-interface GUI with multi-language support.
+[Reproduce the curve](docs/quickstart.md#experiment) · [Read the calculation](examples/expansion.py)
 
-It is a working prototype, not a production-grade tool. I open-sourced it to make my methodology public and to invite collaboration from researchers interested in AI-augmented scientific software development.
+The **5.37%** difference is a prediction from two chosen models. Determining which one the data favour requires measurements, their covariance and a likelihood.
 
-Methodology
+## Choose a starting point
 
-Architecture and design: by the author
-Implementation: AI-orchestrated (Claude, codex, trae.ia...) with empirical validation against primary literature
-Validation: against published CAMB examples and Planck/DES data formats
-Status: prototype. Issues and limitations are documented in the Issues tab.
+| Goal | Start here |
+| --- | --- |
+| Open the desktop | [Windows and Python setup](docs/quickstart.md#install). Choose NORMAL or RETRO and one of seven interface languages. |
+| Teach or explore | Run `python -m examples.expansion` from the repository root. Change one parameter and compare the CSV rows. |
+| Work with observations | Review [supernova and BAO assumptions](docs/validation.md#public) before fitting. The public BAO implementation can substitute unit errors. |
+| Inspect the implementation | [CAMB adapter](axon/core/boltzmann.py) · [parameter configuration](axon/config.py) · [sampling](axon/pipeline/runner.py) |
+| Reproduce or question a result | [Reporting checklist](CONTRIBUTING.md) · [Open an issue](https://github.com/salvadorrenovell/axon_cosmocore/issues/new/choose) |
 
-## Key Features
+## Which AXON am I using?
 
-### 1. Research-Grade Physics Engine
-*   **CAMB (Code for Anisotropies in the Microwave Background):** The gold standard for Boltzmann solvers.
-*   **MCMC Sampling (emcee):** Affine Invariant Ensemble Sampler for robust parameter estimation.
-*   **Nested Sampling (dynesty):** Calculates **Bayesian Evidence (Z)** for rigorous model comparison (e.g., $\Lambda$CDM vs. Dynamic Dark Energy).
+**This repository** contains the public research prototype under the [MIT licence](LICENSE). The [Python package](axon/__init__.py) reports `2.0.0`. Cite the exact Git commit because older materials use different version labels.
 
-### 2. Dual Interface System
-Choose the workflow that fits your needs:
-*   **🟦 NORMAL (PROFESSIONAL):** A clean, high-contrast interface inspired by particle accelerator control software. Ideal for academic work and paper writing.
-*   **🟩 RETRO (LEGACY):** A "Fallout-style" retro-futuristic interface with green phosphor aesthetics. Perfect for teaching, demonstrations, and sci-fi enthusiasts.
+**AXON Pro** is the next development line, 2.7 dev, targeting Windows x64 under GPL-3.0-only. Its private beta, scientific checks and pending multi-node work are described in the [validation record](docs/validation.md#pro). This documentation update ships no Pro installer or Planck chains.
 
-### 3. Fully Offline & Portable
-*   **Zero-Internet Installation:** The "Offline Bundle" includes all dependencies (wheels) locally.
-*   **Self-Contained:** Runs in an isolated virtual environment (`venv`) to avoid conflicts with your system.
+## Authorship and citation
 
-### 4. Global Accessibility
-Fully localized interface and documentation in **7 Languages**:
-*   🇺🇸 English
-*   🇪🇸 Español
-*   🇫🇷 Français
-*   🇵🇹 Português
-*   🇷🇺 Русский
-*   🇨🇳 中文 (Chinese)
-*   🇸🇦 العربية (Arabic)
-
-##  Installation
-
-### Windows (Recommended)
-We provide a "One-Click" installer for Windows users:
-1.  Download the latest release zip.
-2.  Run `setup_windows.bat`.
-    *   *It will automatically detect if you are offline and install from the local `dependencies/` folder.*
-3.  Launch with `start_axon.bat`.
-
-### Linux / macOS (Manual)
-1.  Clone the repository:
-    ```bash
-    git clone https://github.com/your-username/axon-cosmocore.git
-    cd axon-cosmocore
-    ```
-2.  Create a virtual environment:
-    ```bash
-    python3 -m venv venv
-    source venv/bin/activate
-    ```
-3.  Install dependencies:
-    ```bash
-    pip install -r requirements.txt
-    ```
-4.  Run the GUI:
-    ```bash
-    python run_gui.py
-    ```
-
-##  Data & Models
-Axon comes pre-loaded with modern datasets:
-*   **Supernovae Ia:** Pantheon+ Analysis.
-*   **BAO (Baryon Acoustic Oscillations):** SDSS / DESI / BOSS.
-*   **Models:** $\Lambda$CDM, wCDM (CPL parametrization for Dark Energy).
-
-##  Documentation
-Comprehensive PDF manuals are generated in the `docs/` folder for all supported languages, covering:
-*   Theoretical background.
-*   Step-by-step analysis guide.
-*   Interpretation of Triangle Plots and Constraints.
-
-##  Contributing
-This project is open-source under the **MIT License**. We welcome contributions from students, educators, and researchers worldwide.
-
----
-*"The universe is not only stranger than we suppose, but stranger than we can suppose."* - J.B.S. Haldane
-
-**Developed by Salvador Renovell Jimenez**
+Salvador Renovell Jimenez designed AXON and directed its AI-assisted implementation. Scientific claims should be checked against the code, inputs and numerical controls. Use GitHub’s **Cite this repository** menu or [CITATION.cff](CITATION.cff), include your commit and cite the engines and data releases used in your analysis separately.

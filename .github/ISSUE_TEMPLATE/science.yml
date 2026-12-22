@@ -1,0 +1,38 @@
+name: "Scientific discrepancy / Discrepancia científica"
+description: "Compare numerical results / Comparar resultados numéricos"
+body:
+  - type: textarea
+    id: environment
+    attributes:
+      label: "Environment / Entorno"
+      description: "Commit, OS, Python, dependencies, interface / Commit, sistema, Python, bibliotecas e interfaz"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: "Reproduction / Reproducción"
+      description: "Minimal public example or steps / Ejemplo público mínimo o pasos"
+    validations:
+      required: true
+  - type: textarea
+    id: inputs
+    attributes:
+      label: "Scientific inputs / Entradas científicas"
+      description: "Model, units, data release, covariance, priors, seed / Modelo, unidades, datos, covarianza, distribuciones a priori y semilla"
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: "Expected / Resultado esperado"
+      description: "Reference and tolerance / Referencia y tolerancia"
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: "Observed / Resultado observado"
+      description: "Remove private paths and sensitive information / Elimina rutas privadas e información sensible"
+    validations:
+      required: true
