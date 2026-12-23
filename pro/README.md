@@ -35,4 +35,4 @@ Stop if a command fails. The preparation step downloads the [classy 3.3.4.0 sour
 
 This development release contains source code. There is no public Windows installer, observation bundle, Planck chain or prebuilt CLASS executable in this directory. The [validation record](VALIDATION.md) distinguishes reproducibility, simulated coverage and convergence.
 
-AXON Pro code © 2026 Salvador Renovell, [GPL-3.0-only](LICENSE). The original prototype retains its [MIT notice](../LICENSE). [CLASS](engines/class/COPYING.LESSER) and other third-party components retain their own terms. Check CAMB's LICENCE.txt for its publication, bug reporting and notice requirements. Cite the exact commit, engine versions, observations and configuration.
+AXON Pro code © 2026 Salvador Renovell, [GPL-3.0-only](LICENSE). The [prototype licence](../LICENSE) applies separately to the original code at repository root. [CLASS](engines/class/COPYING.LESSER) and other third-party components retain their own terms. Check CAMB's LICENCE.txt for its publication, bug reporting and notice requirements. Cite the exact commit, engine versions, observations and configuration.
