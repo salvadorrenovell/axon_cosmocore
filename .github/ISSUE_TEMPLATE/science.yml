@@ -1,6 +1,17 @@
 name: "Scientific discrepancy / Discrepancia científica"
 description: "Compare numerical results / Comparar resultados numéricos"
 body:
+  - type: dropdown
+    id: edition
+    attributes:
+      label: "Edition / Edición"
+      options:
+        - "AXON Pro 2.7 (pro/)"
+        - "AXON 2.0 (root / raíz)"
+        - "Examples or documentation / Ejemplos o documentación"
+        - "Other or unsure / Otra o sin identificar"
+    validations:
+      required: true
   - type: textarea
     id: environment
     attributes:

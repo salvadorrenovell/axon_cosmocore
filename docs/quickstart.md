@@ -1,6 +1,8 @@
-# From a clean checkout to a prediction
+# AXON 2.0 · From a clean checkout to a prediction
 
 [English home](../README.md) · [Español](#es) · [Scientific scope](validation.md)
+
+For the Windows development edition, use the [AXON Pro setup guide](../pro/README.md#install).
 
 <a id="install"></a>
 ## Install
@@ -73,6 +75,8 @@ python -m pip freeze
 
 <a id="es"></a>
 ## Guía en español
+
+Estas instrucciones corresponden al prototipo 2.0. Para la edición de desarrollo de Windows, consulta la [instalación de Pro](../pro/README.es.md#instalar).
 
 [Portada](../README.es.md) · [Alcance científico](validation.md#es)
 

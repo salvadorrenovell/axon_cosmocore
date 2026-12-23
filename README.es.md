@@ -1,52 +1,40 @@
 ![AXON CosmoCore](docs/brand/cosmocore.svg)
 
-**Explora la expansión del universo y ajusta modelos cosmológicos desde tu ordenador.**
+**Explora la expansión del universo, calcula espectros del fondo cósmico de microondas y ajusta modelos cosmológicos desde tu ordenador.**
 
-[English](README.md) · [Instalación](docs/quickstart.md#es) · [Alcance científico](docs/validation.md#es) · [Colaborar](CONTRIBUTING.md#es) · [Prototipo · MIT](LICENSE) · [Pro · GPL-3.0-only](pro/LICENSE)
+[English](README.md) · [Instalar Pro](pro/README.es.md#instalar) · [Manual científico](docs/science.es.md) · [Validación](docs/validation.md#es) · [Colaborar](CONTRIBUTING.md#es)
 
-> **[AXON Pro 2.7 · Código fuente para Windows](pro/README.es.md)**  
-> Contrasta CAMB y CLASS, programa sesiones breves y [reproduce el ensayo de 2.000 ajustes](pro/VALIDATION.md#es). [Novedades](pro/CHANGELOG.md)
+## Elige tu edición
 
-[Manual científico](docs/science.es.md) · [Seminario de 15 minutos](docs/seminar.es.ipynb) · [Datos del ejercicio](docs/cmb-demo/run.json)
+| | AXON Pro 2.7 | AXON 2.0 |
+|---|---|---|
+| Para qué sirve | Contrastar CAMB y CLASS, ajustar observaciones y revisar cadenas | Estudiar el modelo original y reproducir el ejemplo de expansión |
+| Estado | Código en desarrollo · Windows x64 · Python 3.13 | Prototipo de investigación · Python 3.10 o posterior |
+| Primeros pasos | [Compilar Pro](pro/README.es.md#instalar) · [Guía de uso](pro/docs/guide.es.md) | [Instalar el prototipo](docs/quickstart.md#es) |
+| Código y licencia | [`pro/`](pro/) · [GPL-3.0-only](pro/LICENSE) | [`axon/`](axon/) · [MIT](LICENSE) |
 
-AXON conecta una interfaz de escritorio en Python con CAMB, emcee y dynesty. Puedes empezar por una predicción, revisar sus supuestos y decidir después qué observaciones permitirían contrastarla. Una vez instaladas las dependencias, el ejemplo funciona sin conexión y sin descargar catálogos.
+Usa un entorno de Python distinto para cada edición. Ambas importan un paquete llamado `axon`. Pro se distribuye aquí como código fuente. Los catálogos se importan aparte y el instalador de Windows sigue siendo privado.
 
-## ¿Cuánto cambia la expansión al variar la energía oscura?
+## ¿Cómo se vería un cambio en el espectro primordial?
 
-Fijamos el ritmo de expansión actual y las densidades físicas de materia. Cambiamos el valor constante de la ecuación de estado de la energía oscura de **w = −1** a **w = −0,8**. Ambos modelos coinciden hoy. A un desplazamiento al rojo **z = 1**, predicen **120,67** y **127,15 km/s/Mpc**, respectivamente.
+En este ejemplo de CAMB aumentamos un **12 %** la potencia primordial. El mayor cambio absoluto del espectro de temperatura aparece en **ℓ = 523**. En ese multipolo, la potencia sube un **6,97 %**. Las curvas comparan dos predicciones teóricas.
 
-![Cambio relativo de la tasa de expansión entre z = 0 y 3. Alcanza su máximo cerca de z = 0,75 y vale un 5,37 % en z = 1](docs/expansion.svg)
-
-[Reproducir la curva](docs/quickstart.md#experimento) · [Examinar el cálculo](examples/expansion.py)
-
-La diferencia del **5,37 %** procede de los dos modelos elegidos. Para decidir cuál describe mejor el universo hacen falta mediciones, su covarianza y una función de verosimilitud.
-
-## Por dónde empezar
-
-| Objetivo | Primer paso |
-| --- | --- |
-| Abrir el escritorio | [Instalar AXON](docs/quickstart.md#es). Elige NORMAL o RETRO y uno de los siete idiomas. |
-| Preparar una clase | Ejecuta `python -m examples.expansion` en la raíz del proyecto. Modifica un parámetro y compara las filas del CSV. |
-| Ajustar observaciones | Revisa [los supuestos de supernovas y BAO](docs/validation.md#es). La implementación pública de BAO puede sustituir incertidumbres por la unidad. |
-| Revisar el código | [Conexión con CAMB](axon/core/boltzmann.py) · [Configuración](axon/config.py) · [Muestreo](axon/pipeline/runner.py) |
-| Reproducir o cuestionar un resultado | [Qué registrar](CONTRIBUTING.md#es) · [Abrir una incidencia](https://github.com/salvadorrenovell/axon_cosmocore/issues/new/choose) |
-
-## AXON Pro en imágenes
-
-**Versión de desarrollo de AXON Pro 2.7.** ¿Dónde aparece en el cielo un aumento del 12 % en la potencia primordial? En esta ejecución de CAMB, el mayor cambio absoluto de TT se produce en ℓ = 523. Allí la potencia aumenta un **6,97 %**.
-
-![AXON Pro en español. Espectro de temperatura del fondo cósmico y diferencia respecto al modelo de referencia](docs/screens/tt-ES.png)
+![AXON Pro muestra el espectro de temperatura del fondo cósmico y la diferencia respecto al modelo de referencia](docs/screens/tt-ES.png)
 
 [Inicio](docs/screens/launch-ES.png) · [Espectro primordial](docs/screens/pk-ES.png) · [Correlación TE](docs/screens/te-ES.png)
 
-La captura muestra dos predicciones teóricas. Puedes [recalcular los espectros](examples/check_cmb.py) sin instalar Pro o seguir el [seminario en español](docs/seminar.es.ipynb) con las tablas ya calculadas. El ajuste de Planck se estudia por separado.
+## Reproduce un resultado
 
-## ¿Qué versión estoy usando?
+| Experimento | Qué puedes comprobar | Recursos |
+|---|---|---|
+| Historia de la expansión | En z = 1, cambiar w de −1 a −0,8 aumenta H(z) un 5,37 % con las demás entradas fijas. | [Ejecutar el ejemplo](docs/quickstart.md#experimento) · [Ver la curva](docs/expansion.svg) |
+| Fondo cósmico | Recalcula TT, EE y TE y compara los resultados con las tablas guardadas. | [Seminario de 15 minutos](docs/seminar.es.ipynb) · [Verificar los espectros](examples/check_cmb.py) |
+| Cobertura estadística | La región conjunta nominal del 95 % incluyó los parámetros inyectados en 1.899 de 2.000 ajustes sintéticos. | [Protocolo y control negativo](pro/VALIDATION.md#es) · [Resultados](pro/coverage-reference.json) |
 
-**La raíz del repositorio** contiene el prototipo público de investigación bajo [licencia MIT](LICENSE). El [paquete Python](axon/__init__.py) indica `2.0.0`. Cita el commit exacto porque los materiales anteriores emplean distintas numeraciones.
+**Alcance científico.** El ensayo de cobertura utiliza distancias simuladas con covarianza conocida. Siguen pendientes la convergencia de la campaña conjunta de Planck y las pruebas de rendimiento en varios nodos físicos. Consulta [las comprobaciones de cada edición](docs/validation.md#es) antes de interpretar un ajuste.
 
-**[AXON Pro](pro/README.es.md)** se encuentra en `pro/` con un entorno independiente y [licencia GPL-3.0-only](pro/LICENSE). Consulta la [instalación para Windows x64](pro/README.es.md) y el [registro de validación](docs/validation.md#pro-es).
+## Citar y colaborar
 
-## Autoría y cita
+Salvador Renovell Jimenez diseñó AXON y dirigió su implementación asistida por IA. Al [citar AXON](CITATION.cff), indica la edición, el commit y las versiones de los motores y los datos. Cita también a los equipos que desarrollaron los motores y publicaron las observaciones.
 
-Salvador Renovell Jimenez diseñó AXON y dirigió su implementación asistida por IA. Las conclusiones científicas deben contrastarse con el código, los datos de entrada y los controles numéricos. Usa [CITATION.cff](CITATION.cff), añade el commit y cita por separado los motores y las versiones de los catálogos que hayas empleado.
+[Novedades](pro/CHANGELOG.md) · [Comunicar una discrepancia](https://github.com/salvadorrenovell/axon_cosmocore/issues/new/choose) · [Guía de colaboración](CONTRIBUTING.md#es)

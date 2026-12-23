@@ -2,7 +2,7 @@
 
 [Portada](../README.es.md) · [English](science.md) · [Seminario](seminar.es.ipynb) · [Registro de validación](validation.md#es)
 
-**¿Qué podemos deducir de dos curvas?** Este manual sigue una modificación del modelo desde los parámetros de entrada hasta su efecto en una predicción. El primer ejercicio utiliza el prototipo público. El segundo trabaja con resultados exportados desde AXON Pro 2.7 dev. Puedes comprobar ambos cálculos sin instalar la beta privada.
+**¿Qué podemos deducir de dos curvas?** Este manual sigue una modificación del modelo desde los parámetros de entrada hasta su efecto en una predicción. El primer ejercicio utiliza el prototipo público. El segundo trabaja con resultados exportados desde AXON Pro 2.7 dev. Puedes comprobar ambos cálculos sin instalar Pro.
 
 ## 1. Cambiar la historia de la expansión
 
@@ -58,7 +58,7 @@ TE cruza el cero entre ℓ = 52 y 53 y de nuevo entre 211 y 212. Cerca del cero 
 
 - **Sin CAMB**, abre el [seminario](seminar.es.ipynb). GitHub muestra los resultados guardados. Las cuatro celdas de código utilizan la biblioteca estándar de Python para verificar tres huellas digitales, evaluar el rasgo y recuperar los máximos. Mantén [plot.png](cmb-demo/plot.png) junto a los CSV. Cambiar los saltos de línea puede alterar las huellas.
 - **Con CAMB 1.6.5 y NumPy**, ejecuta `python examples/check_cmb.py` desde la raíz del repositorio. El [programa independiente de la interfaz](../examples/check_cmb.py) recalcula ambos espectros utilizando 16.385 puntos para el rasgo primordial frente a los 8.193 de la aplicación. Ambas cuadrículas abarcan de 10⁻⁹ a 10³ Mpc⁻¹. La tabla destinada a la visualización cubre un intervalo menor.
-- **Con la beta privada**, entra en Lite, recupera la cosmología inicial en 02 y abre 08 P(k) · CAMB. Introduce 12 %, 0,04 Mpc⁻¹ y 0,16. Pulsa Calcular CMB, selecciona TE y exporta a una carpeta nueva. Compara los parámetros del registro antes de revisar los números.
+- **Con [AXON Pro](../pro/README.es.md)**, entra en Lite, recupera la cosmología inicial en 02 y abre 08 P(k) · CAMB. Introduce 12 %, 0,04 Mpc⁻¹ y 0,16. Pulsa Calcular CMB, selecciona TE y exporta a una carpeta nueva. Compara los parámetros del registro antes de revisar los números.
 
 La comprobación admite una diferencia absoluta de 10⁻⁶ µK² más 10⁻⁶ veces el valor absoluto de cada referencia. En Windows, el modelo de referencia coincidió exactamente. La mayor discrepancia del modelo con rasgo fue 6,90 × 10⁻⁸ µK² en TT. Ambas ejecuciones usan CAMB. Este ensayo comprueba la sensibilidad a la cuadrícula y la exportación. La comparación con otro motor requiere un ensayo distinto.
 

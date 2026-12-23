@@ -2,7 +2,7 @@
 
 [Home](../README.md) · [Español](science.es.md) · [Seminar notebook](seminar.ipynb) · [Validation record](validation.md)
 
-**What can we infer from two curves?** This guide follows a model change from its input parameters to a measurable prediction. The first exercise uses the public prototype. The second uses exported calculations from AXON Pro 2.7 dev. Both calculations can be checked without the private application.
+**What can we infer from two curves?** This guide follows a model change from its input parameters to a measurable prediction. The first exercise uses the public prototype. The second uses exported calculations from AXON Pro 2.7 dev. Both calculations can be checked without installing Pro.
 
 ## 1. Change the expansion history
 
@@ -58,7 +58,7 @@ TE crosses zero between ℓ = 52 and 53, and again between 211 and 212. Ratios n
 
 - **Without CAMB**, open the [seminar](seminar.ipynb). The saved output is readable directly. Running its four code cells in order uses the Python standard library to verify the three file hashes, evaluate the feature and recover the peaks. Keep [plot.png](cmb-demo/plot.png) beside the CSV files. Line-ending conversions can change their hashes.
 - **With CAMB 1.6.5 and NumPy**, run `python examples/check_cmb.py` from the repository root. The [standalone script](../examples/check_cmb.py) recomputes both spectra using 16,385 primordial grid points for the feature, compared with 8,193 in the desktop run. The two grids span 10⁻⁹ to 10³ Mpc⁻¹. The display table samples a narrower range.
-- **With the private beta**, choose Lite, restore the default cosmology in section 02 and open 08 P(k) · CAMB. Set 12%, 0.04 Mpc⁻¹ and 0.16. Compute the CMB, select TE, export into a new directory and compare the manifest before comparing numbers.
+- **With [AXON Pro](../pro/README.md)**, choose Lite, restore the default cosmology in section 02 and open 08 P(k) · CAMB. Set 12%, 0.04 Mpc⁻¹ and 0.16. Compute the CMB, select TE, export into a new directory and compare the manifest before comparing numbers.
 
 The standalone check uses an absolute tolerance of 10⁻⁶ µK² plus 10⁻⁶ times each absolute reference value. In the Windows check the baseline matched exactly. The largest feature discrepancy was 6.90 × 10⁻⁸ µK² in TT. Both calculations use CAMB. This checks grid sensitivity and the export path. An independent solver comparison would be a different test.
 

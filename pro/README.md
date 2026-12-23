@@ -1,6 +1,6 @@
 # AXON CosmoCore Pro · 2.7.0.dev1
 
-[Español](README.es.md) · [Validation](VALIDATION.md) · [Release notes](CHANGELOG.md) · [GPL-3.0-only](LICENSE)
+[Home](../README.md) · [User guide](docs/guide.md) · [Español](README.es.md) · [Validation](VALIDATION.md) · [Release notes](CHANGELOG.md) · [GPL-3.0-only](LICENSE)
 
 Fit distance measurements and inspect posterior distributions in a Windows desktop workspace. **Start without a catalogue** by computing a theoretical CMB spectrum. You can then import observations and decide which parameters the data can constrain.
 
@@ -10,9 +10,12 @@ Fit distance measurements and inspect posterior distributions in a Windows deskt
 | Precision | Configure the external Planck products and the joint design | Blockwise HDF5 chain, run metadata and restart state |
 | Experiments | Open a directory of completed runs | Comparisons and replica diagnostics |
 
+<a id="install"></a>
 ## Run from source on Windows x64
 
-Use **Python 3.13 x64** and the **x64 Native Tools Command Prompt for Visual Studio** with the C++ workload and Windows SDK. Start in this `pro` directory. Keep this environment separate from the prototype at repository root.
+Use **Python 3.13 x64** and the **x64 Native Tools Command Prompt for Visual Studio** with the C++ workload and Windows SDK. Keep this environment separate from the prototype at repository root.
+
+From the repository root, run `cd pro` first.
 
 ~~~bat
 py -3.13 -m venv .venv
@@ -29,7 +32,7 @@ Stop if a command fails. The preparation step downloads the [classy 3.3.4.0 sour
 
 **For observations**, open Lite → Data → Import observations. Supply each measured vector alongside its matching covariance. [File names and source links](axon/data/sources.json) are version-specific. The preview can display an unselected block. Check the inclusion indicator before starting a fit.
 
-**For Precision**, install the optional dependencies with `.venv\Scripts\python.exe -m pip install -r requirements-precision-windows.txt`. Import Pantheon+ and DESI DR1 and configure a directory containing science.json, controls and licensed Planck products. The desktop requests a pause after 15 minutes by default and waits for a saved block. Set zero for no limit. See [the operating guide in Spanish](AXON_Guia_beta_19.md#4-precision).
+**For Precision**, install the optional dependencies with `.venv\Scripts\python.exe -m pip install -r requirements-precision-windows.txt`. Import Pantheon+ and DESI DR1 and configure a directory containing science.json, controls and licensed Planck products. The desktop requests a pause after 15 minutes by default and waits for a saved block. Set zero for no limit. See [Precision and recovery](docs/guide.md#precision).
 
 ## Scope and attribution
 

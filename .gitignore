@@ -43,4 +43,13 @@ data/mock_*.csv
 .vscode/
 .idea/
 .DS_Store
-*.lnk  
+*.lnk
+
+# Local experiments and generated reports
+/expansion.csv
+/pro/check.json
+/pro/AXON-Pk-*/
+/pro/precision-*/
+*.pending
+.pytest_cache/
+.ruff_cache/
