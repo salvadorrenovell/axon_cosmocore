@@ -17,7 +17,9 @@ For a reproducible fit, record the model, free and fixed parameters, priors, inp
 <a id="pro"></a>
 ## AXON Pro · development record
 
-Internal checks as of **22 December 2026** concern a separate 2.7 dev build. They do not certify this checkout.
+**23 December 2026.** [Pro source](../pro/README.md) is available separately from the prototype. The internal Windows candidate passed 159 distinct tests across multiple runs. A source rebuild reproduced [the coverage study](../pro/VALIDATION.md). The joint Planck campaign is paused at 1,516 / 4 / 4 / 4 steps. No convergence claim follows from these partial runs.
+
+Earlier checks, 22 December 2026
 
 - **Desktop.** A repeat run passed 128 tests. The Windows check covered two interface styles, seven languages and three window sizes in a temporary profile. A first-run discrepancy in a zero-amplitude spectrum comparison reached 8.88 × 10⁻¹⁶ in absolute value. Exact repeats passed. The cause remains open.
 - **Planck.** Plik Lite TTTEEE, Commander TT and SimAll EE passed initial likelihood checks with clipy-like. The planned joint ΛCDM run includes Pantheon+ without calibrators and DESI DR1. Four ensembles of 16 walkers target 5,000 steps each with 1,000 discarded. They start near the same centre. Mixing, sensitivity to initialization and convergence still require review. Native clik equivalence remains unverified.
@@ -38,7 +40,9 @@ En la versión pública conviene comprobar cuatro puntos antes de comunicar resu
 <a id="pro-es"></a>
 ## AXON Pro · registro de desarrollo
 
-Controles internos del **22 de diciembre de 2026** sobre la compilación independiente 2.7 dev.
+**23 de diciembre de 2026.** Las [fuentes de Pro](../pro/README.es.md) se publican por separado del prototipo. La candidata interna de Windows superó 159 pruebas distintas en varias tandas. La recompilación reprodujo [el ensayo de cobertura](../pro/VALIDATION.md#es). La campaña conjunta de Planck sigue en pausa con 1.516 / 4 / 4 / 4 pasos. Estos datos parciales no acreditan convergencia.
+
+Controles anteriores del 22 de diciembre de 2026
 
 - **Escritorio.** La segunda ejecución superó 128 pruebas. El ensayo de Windows combinó dos interfaces, siete idiomas y tres tamaños de ventana en un perfil temporal. La primera comparación de espectros con amplitud cero mostró una diferencia absoluta máxima de 8,88 × 10⁻¹⁶. Las repeticiones exactas pasaron. La causa sigue abierta.
 - **Planck.** Plik Lite TTTEEE, Commander TT y SimAll EE superaron los controles iniciales con clipy-like. El ajuste conjunto ΛCDM incorpora Pantheon+ sin calibradores y DESI DR1. Se han previsto cuatro conjuntos de 16 caminantes, 5.000 pasos por conjunto y 1.000 de descarte. Parten cerca del mismo centro. Queda estudiar mezcla, sensibilidad al inicio y convergencia, además de contrastar con clik nativo.

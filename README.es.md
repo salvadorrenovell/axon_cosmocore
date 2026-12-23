@@ -2,7 +2,10 @@
 
 **Explora la expansión del universo y ajusta modelos cosmológicos desde tu ordenador.**
 
-[English](README.md) · [Instalación](docs/quickstart.md#es) · [Alcance científico](docs/validation.md#es) · [Colaborar](CONTRIBUTING.md#es) · [MIT](LICENSE)
+[English](README.md) · [Instalación](docs/quickstart.md#es) · [Alcance científico](docs/validation.md#es) · [Colaborar](CONTRIBUTING.md#es) · [Prototipo · MIT](LICENSE) · [Pro · GPL-3.0-only](pro/LICENSE)
+
+> **[AXON Pro 2.7 · Código fuente para Windows](pro/README.es.md)**  
+> Contrasta CAMB y CLASS, programa sesiones breves y [reproduce el ensayo de 2.000 ajustes](pro/VALIDATION.md#es). [Novedades](pro/CHANGELOG.md)
 
 [Manual científico](docs/science.es.md) · [Seminario de 15 minutos](docs/seminar.es.ipynb) · [Datos del ejercicio](docs/cmb-demo/run.json)
 
@@ -30,7 +33,7 @@ La diferencia del **5,37 %** procede de los dos modelos elegidos. Para decidir c
 
 ## AXON Pro en imágenes
 
-**Vista previa de la beta privada 2.7 dev.** ¿Dónde aparece en el cielo un aumento del 12 % en la potencia primordial? En esta ejecución de CAMB, el mayor cambio absoluto de TT se produce en ℓ = 523. Allí la potencia aumenta un **6,97 %**.
+**Versión de desarrollo de AXON Pro 2.7.** ¿Dónde aparece en el cielo un aumento del 12 % en la potencia primordial? En esta ejecución de CAMB, el mayor cambio absoluto de TT se produce en ℓ = 523. Allí la potencia aumenta un **6,97 %**.
 
 ![AXON Pro en español. Espectro de temperatura del fondo cósmico y diferencia respecto al modelo de referencia](docs/screens/tt-ES.png)
 
@@ -40,9 +43,9 @@ La captura muestra dos predicciones teóricas. Puedes [recalcular los espectros]
 
 ## ¿Qué versión estoy usando?
 
-**Este repositorio** contiene el prototipo público de investigación bajo [licencia MIT](LICENSE). El [paquete Python](axon/__init__.py) indica `2.0.0`. Cita el commit exacto porque los materiales anteriores emplean distintas numeraciones.
+**La raíz del repositorio** contiene el prototipo público de investigación bajo [licencia MIT](LICENSE). El [paquete Python](axon/__init__.py) indica `2.0.0`. Cita el commit exacto porque los materiales anteriores emplean distintas numeraciones.
 
-**AXON Pro** es la siguiente línea de desarrollo, 2.7 dev para Windows x64, con licencia prevista GPL-3.0-only. El [registro de validación](docs/validation.md#pro-es) distingue la beta privada, los controles científicos y la prueba multinodo pendiente. Esta actualización documental no distribuye el instalador de Pro ni las cadenas de Planck.
+**[AXON Pro](pro/README.es.md)** se encuentra en `pro/` con un entorno independiente y [licencia GPL-3.0-only](pro/LICENSE). Consulta la [instalación para Windows x64](pro/README.es.md) y el [registro de validación](docs/validation.md#pro-es).
 
 ## Autoría y cita
 

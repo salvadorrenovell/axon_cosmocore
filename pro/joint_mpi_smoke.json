@@ -1,0 +1,31 @@
+{
+  "params": {
+    "H0": 67.4,
+    "Om": 0.315,
+    "Obh2": 0.0224,
+    "ns": 0.965,
+    "As": 2.1e-09,
+    "tau": 0.054,
+    "mnu": 0.06,
+    "Neff": 3.046
+  },
+  "nuisance": {
+    "A_planck": 1.0
+  },
+  "datasets": {
+    "snia": "plus",
+    "bao": "desi"
+  },
+  "walkers": 4,
+  "bounds": {
+    "H0": [
+      60,
+      75
+    ]
+  },
+  "gaussian": {},
+  "steps": 2,
+  "burn": 0,
+  "seed": 13,
+  "block": 1
+}

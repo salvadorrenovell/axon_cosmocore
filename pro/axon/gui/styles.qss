@@ -1,0 +1,152 @@
+/* 
+   AXON COSMOCORE - RETRO MS-DOS CRT THEME
+   Fondo negro profundo, verde fósforo, fuentes monoespaciadas.
+*/
+
+QWidget {
+    background-color: #000000;
+    color: #33ff00;
+    font-family: "Courier New", "Consolas", monospace;
+    font-size: 14px;
+}
+
+/* ── Frames & Contenedores ── */
+QFrame {
+    border: 2px solid #33ff00;
+    border-radius: 0px; /* Sin bordes redondeados */
+    background-color: #050505;
+}
+
+/* ── Botones Retro ── */
+QPushButton {
+    background-color: #000000;
+    color: #33ff00;
+    border: 2px solid #33ff00;
+    padding: 8px 16px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+QPushButton:hover {
+    background-color: #33ff00;
+    color: #000000;
+    /* Efecto Glow */
+    border: 2px solid #ccffcc;
+}
+
+QPushButton:pressed {
+    background-color: #1a8000;
+    color: #ffffff;
+    border: 2px inset #33ff00;
+}
+
+QPushButton:disabled {
+    color: #1a4d00;
+    border-color: #1a4d00;
+    background-color: #000000;
+}
+
+/* ── Tablas (ASCII Style) ── */
+QTableWidget {
+    gridline-color: #33ff00;
+    background-color: #000000;
+    color: #33ff00;
+    border: 2px solid #33ff00;
+    selection-background-color: #33ff00;
+    selection-color: #000000;
+}
+
+QHeaderView::section {
+    background-color: #000000;
+    color: #33ff00;
+    border: 1px solid #33ff00;
+    padding: 4px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+/* ── Inputs (Campos de Texto) ── */
+QLineEdit, QSpinBox, QDoubleSpinBox, QComboBox {
+    background-color: #000000;
+    color: #33ff00;
+    border: 1px solid #33ff00;
+    padding: 4px;
+    font-family: "Courier New", monospace;
+}
+
+QLineEdit:focus, QSpinBox:focus, QDoubleSpinBox:focus, QComboBox:focus {
+    border: 2px solid #33ff00;
+    /* Glow effect fake via border */
+}
+
+/* ── Scrollbars (Bloque Sólido) ── */
+QScrollBar:vertical {
+    background: #000000;
+    width: 16px;
+    margin: 0px;
+    border-left: 1px solid #33ff00;
+}
+
+QScrollBar::handle:vertical {
+    background: #33ff00;
+    min-height: 20px;
+}
+
+QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical {
+    background: #000000;
+    height: 0px;
+}
+
+/* ── Pestañas (Tabs) ── */
+QTabWidget::pane {
+    border: 2px solid #33ff00;
+    top: -1px; 
+}
+
+QTabBar::tab {
+    background: #000000;
+    color: #33ff00;
+    border: 1px solid #33ff00;
+    padding: 8px 16px;
+    margin-right: 2px;
+}
+
+QTabBar::tab:selected {
+    background: #33ff00;
+    color: #000000;
+    font-weight: bold;
+}
+
+/* ── Checkboxes ── */
+QCheckBox {
+    color: #33ff00;
+    spacing: 8px;
+}
+
+QCheckBox::indicator {
+    width: 14px;
+    height: 14px;
+    border: 1px solid #33ff00;
+    background: #000000;
+}
+
+QCheckBox::indicator:checked {
+    background: #33ff00;
+    /* Simula una X o bloque */
+    image: none; 
+}
+
+/* ── GroupBox ── */
+QGroupBox {
+    border: 2px solid #33ff00;
+    margin-top: 20px;
+    font-weight: bold;
+}
+
+QGroupBox::title {
+    subcontrol-origin: margin;
+    subcontrol-position: top center;
+    padding: 0 5px;
+    background-color: #000000;
+    color: #33ff00;
+}

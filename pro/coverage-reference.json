@@ -1,0 +1,76 @@
+{
+  "script_sha256": "2a7dacad0ce82375d08891183dcfc40e963e538555ae4f4cc066f2c311a6314b",
+  "N": 2000,
+  "interval_method": "Clopper-Pearson, Bonferroni 6, family 95%",
+  "mean_pull": [
+    0.01876747307960042,
+    -0.028919415645764956
+  ],
+  "sd_pull": [
+    0.997830286409081,
+    1.0026813212172019
+  ],
+  "rows": [
+    {
+      "parameter": "H0",
+      "nominal": 0.682689492137,
+      "allowed_margin": 0.05,
+      "count": 1384,
+      "lower": 0.6640572037830706,
+      "upper": 0.7189768868676669,
+      "negative_count": 756,
+      "passed": true
+    },
+    {
+      "parameter": "Om",
+      "nominal": 0.682689492137,
+      "allowed_margin": 0.05,
+      "count": 1360,
+      "lower": 0.6518042984397419,
+      "upper": 0.7072902759363084,
+      "negative_count": 801,
+      "passed": true
+    },
+    {
+      "parameter": "joint",
+      "nominal": 0.682689492137,
+      "allowed_margin": 0.05,
+      "count": 1360,
+      "lower": 0.6518042984397419,
+      "upper": 0.7072902759363084,
+      "negative_count": 476,
+      "passed": true
+    },
+    {
+      "parameter": "H0",
+      "nominal": 0.95,
+      "allowed_margin": 0.025,
+      "count": 1896,
+      "lower": 0.9334975627966015,
+      "upper": 0.9602194649799947,
+      "negative_count": 1359,
+      "passed": true
+    },
+    {
+      "parameter": "Om",
+      "nominal": 0.95,
+      "allowed_margin": 0.025,
+      "count": 1906,
+      "lower": 0.939093760143555,
+      "upper": 0.9645950640660594,
+      "negative_count": 1343,
+      "passed": true
+    },
+    {
+      "parameter": "joint",
+      "nominal": 0.95,
+      "allowed_margin": 0.025,
+      "count": 1899,
+      "lower": 0.9351727172317749,
+      "upper": 0.9615358977874012,
+      "negative_count": 1063,
+      "passed": true
+    }
+  ],
+  "passed": true
+}

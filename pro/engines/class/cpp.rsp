@@ -1,0 +1,1 @@
+/TP /std:c++17 /EHsc /MT /FIwin.h /nologo /w /utf-8 /O1 /c /MP3 /DHYREC /Iinclude /Iexternal/RecfastCLASS /Iexternal/HyRec2020 /Iexternal/heating /Iexternal/Halofit /Iexternal/HMcode source\harmonic.c source\lensing.c source\perturbations.c source\primordial.c source\transfer.c tools\arrays.c tools\hyperspherical.c external\HMcode\hmcode.c

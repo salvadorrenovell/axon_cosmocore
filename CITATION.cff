@@ -6,7 +6,9 @@ authors:
   - family-names: "Renovell Jimenez"
     given-names: "Salvador"
 repository-code: "https://github.com/salvadorrenovell/axon_cosmocore"
-license: MIT
+license:
+  - MIT
+  - GPL-3.0-only
 keywords:
   - cosmology
   - Bayesian inference

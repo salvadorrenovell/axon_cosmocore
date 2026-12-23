@@ -1,0 +1,21 @@
+Español|English|Français|Português|Русский|中文|العربية
+Instalar AXON|Install AXON|Installer AXON|Instalar AXON|Установить AXON|安装 AXON|تثبيت AXON
+Desinstalar AXON|Uninstall AXON|Désinstaller AXON|Desinstalar AXON|Удалить AXON|卸载 AXON|إزالة AXON
+Cerrar|Close|Fermer|Fechar|Закрыть|关闭|إغلاق
+Instalación para el usuario actual. Conserva el instalador para desinstalar AXON.|Install for this user. Keep this installer to remove AXON later.|Installation pour cet utilisateur. Gardez cet installateur pour désinstaller AXON.|Instalação para este utilizador. Guarde o instalador para remover o AXON.|Установка для текущего пользователя. Сохраните установщик для удаления AXON.|仅为当前用户安装。请保留安装程序以便卸载。|التثبيت للمستخدم الحالي. احتفظ بالمثبّت لإزالة AXON لاحقًا.
+Se conservarán los archivos modificados y los resultados propios.|Modified files and personal results will be kept.|Les fichiers modifiés et vos résultats seront conservés.|Os ficheiros alterados e os resultados pessoais serão preservados.|Изменённые файлы и ваши результаты будут сохранены.|将保留修改过的文件和个人结果。|سيتم الاحتفاظ بالملفات المعدّلة والنتائج الشخصية.
+¿Desinstalar esta versión?|Uninstall this version?|Désinstaller cette version ?|Desinstalar esta versão?|Удалить эту версию?|卸载此版本？|إزالة هذا الإصدار؟
+Copiando y comprobando archivos…|Copying and verifying files…|Copie et vérification des fichiers…|A copiar e verificar ficheiros…|Копирование и проверка файлов…|正在复制并验证文件…|جارٍ نسخ الملفات والتحقق منها…
+Verificando archivos antes de retirarlos…|Checking files before removal…|Vérification avant suppression…|A verificar antes da remoção…|Проверка перед удалением…|卸载前正在验证文件…|جارٍ التحقق قبل الإزالة…
+Archivos propios o modificados conservados.|Personal or modified files kept.|Fichiers personnels ou modifiés conservés.|Ficheiros pessoais ou alterados preservados.|Личные и изменённые файлы сохранены.|已保留个人或修改过的文件。|تم الاحتفاظ بالملفات الشخصية أو المعدّلة.
+Instalado sin acceso directo. Abre AXON.exe.|Installed without a shortcut. Open AXON.exe.|Installation sans raccourci. Ouvrez AXON.exe.|Instalado sem atalho. Abra AXON.exe.|Установлено без ярлыка. Откройте AXON.exe.|安装完成，未创建快捷方式。请打开 AXON.exe。|تم التثبيت دون اختصار. افتح AXON.exe.
+Desinstalación completada.|Uninstall complete.|Désinstallation terminée.|Desinstalação concluída.|Удаление завершено.|卸载完成。|تمت الإزالة.
+AXON está disponible en el menú Inicio.|AXON is available in the Start menu.|AXON est disponible dans le menu Démarrer.|AXON está disponível no menu Iniciar.|AXON доступен в меню «Пуск».|可在开始菜单中找到 AXON。|يتوفر AXON في قائمة ابدأ.
+Licencias|Licenses|Licences|Licenças|Лицензии|许可证|التراخيص
+Espacio insuficiente.|Insufficient disk space.|Espace disque insuffisant.|Espaço insuficiente.|Недостаточно места.|磁盘空间不足。|مساحة القرص غير كافية.
+Falta la carpeta AXON18 junto al instalador.|Place AXON18 beside the installer.|Placez AXON18 à côté de l’installateur.|Coloque AXON18 junto ao instalador.|Поместите AXON18 рядом с установщиком.|请将 AXON18 放在安装程序旁。|ضع مجلد AXON18 بجوار المثبّت.
+El destino ya existe. Se conserva sin cambios.|Destination exists. No changes made.|La destination existe déjà. Aucun changement.|O destino já existe. Sem alterações.|Папка существует. Изменений нет.|目标已存在，未作更改。|الوجهة موجودة ولا تغيير.
+Usa el instalador de la versión correspondiente.|Use the matching installer.|Utilisez l’installateur de la version correspondante.|Use o instalador da versão correspondente.|Используйте установщик соответствующей версии.|请使用对应版本的安装程序。|استخدم مثبّت الإصدار المطابق.
+No se pudo verificar el archivo.|File verification failed.|Échec de la vérification du fichier.|Falha ao verificar o ficheiro.|Ошибка проверки файла.|文件验证失败。|تعذر التحقق من الملف.
+Ruta no válida o enlazada.|Invalid or linked path.|Chemin incorrect ou lié.|Caminho inválido ou ligado.|Недопустимый путь или ссылка.|路径无效或为链接。|المسار غير صالح أو مرتبط.
+Abrir AXON|Open AXON|Ouvrir AXON|Abrir AXON|Открыть AXON|打开 AXON|فتح AXON

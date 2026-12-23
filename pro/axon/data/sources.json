@@ -1,0 +1,26 @@
+{
+  "lcparam_DS17f.txt": {
+    "sha": "1a9a8865a09ebc5dca570cd2a8965c3747e7f3c0",
+    "display_url": "https://github.com/dscolnic/Pantheon/blob/master/Binned_data/lcparam_DS17f.txt"
+  },
+  "sys_DS17f.txt": {
+    "sha": "72e60029c45a18e775bbf6b8935d3dab58417c4d",
+    "display_url": "https://github.com/dscolnic/Pantheon/blob/master/Binned_data/sys_DS17f.txt"
+  },
+  "desi_2024_gaussian_bao_ALL_GCcomb_mean.txt": {
+    "sha": "6aff4520e478fc305985c1e69f058ccbee4d1936",
+    "display_url": "https://github.com/CobayaSampler/bao_data/blob/master/desi_2024_gaussian_bao_ALL_GCcomb_mean.txt"
+  },
+  "desi_2024_gaussian_bao_ALL_GCcomb_cov.txt": {
+    "sha": "7e3a6666f3d8ec2cda35be35b6ce49486d65c4b6",
+    "display_url": "https://github.com/CobayaSampler/bao_data/blob/master/desi_2024_gaussian_bao_ALL_GCcomb_cov.txt"
+  },
+  "pantheon_plus/Pantheon+SH0ES.dat": {
+    "sha": "cce857db0c15e9ce7a0e0ce77452b6ff62af969a",
+    "display_url": "https://github.com/PantheonPlusSH0ES/DataRelease/tree/main/Pantheon%2B_Data/4_DISTANCES_AND_COVAR"
+  },
+  "pantheon_plus/Pantheon+SH0ES_STAT+SYS.cov": {
+    "sha": "d1a1498154e7ba826df14bdbef35ebcb7f5efba1",
+    "display_url": "https://github.com/PantheonPlusSH0ES/DataRelease/tree/main/Pantheon%2B_Data/4_DISTANCES_AND_COVAR"
+  }
+}

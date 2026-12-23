@@ -2,7 +2,10 @@
 
 **Explore cosmic expansion and fit cosmological models on your own computer.**
 
-[Español](README.es.md) · [Installation](docs/quickstart.md) · [Scientific scope](docs/validation.md) · [Contribute](CONTRIBUTING.md) · [MIT](LICENSE)
+[Español](README.es.md) · [Installation](docs/quickstart.md) · [Scientific scope](docs/validation.md) · [Contribute](CONTRIBUTING.md) · [Prototype · MIT](LICENSE) · [Pro · GPL-3.0-only](pro/LICENSE)
+
+> **[AXON Pro 2.7 · Windows source preview](pro/README.md)**  
+> Compare CAMB and CLASS, plan short sessions and [reproduce the 2,000-fit coverage study](pro/VALIDATION.md). [Release notes](pro/CHANGELOG.md)
 
 [Scientific manual](docs/science.md) · [15-minute seminar](docs/seminar.ipynb) · [Exercise inputs](docs/cmb-demo/run.json)
 
@@ -30,7 +33,7 @@ The **5.37%** difference is a prediction from two chosen models. Determining whi
 
 ## Inside AXON Pro
 
-**Private 2.7 dev preview.** Where would a 12% increase in primordial power show up in the sky? In this CAMB run, the largest absolute TT difference occurs at ℓ = 523. Power at that multipole rises by **6.97%**.
+**AXON Pro 2.7 development build.** Where would a 12% increase in primordial power show up in the sky? In this CAMB run, the largest absolute TT difference occurs at ℓ = 523. Power at that multipole rises by **6.97%**.
 
 ![AXON Pro showing CMB temperature power and the difference from the baseline](docs/screens/tt-EN.png)
 
@@ -40,9 +43,9 @@ The screenshot compares two theoretical predictions. [Recompute the spectra](exa
 
 ## Which AXON am I using?
 
-**This repository** contains the public research prototype under the [MIT licence](LICENSE). The [Python package](axon/__init__.py) reports `2.0.0`. Cite the exact Git commit because older materials use different version labels.
+**The repository root** contains the public research prototype under the [MIT licence](LICENSE). The [Python package](axon/__init__.py) reports `2.0.0`. Cite the exact Git commit because older materials use different version labels.
 
-**AXON Pro** is the next development line, 2.7 dev, targeting Windows x64 under GPL-3.0-only. Its private beta, scientific checks and pending multi-node work are described in the [validation record](docs/validation.md#pro). This documentation update ships no Pro installer or Planck chains.
+**[AXON Pro](pro/README.md)** lives under `pro/` with its own environment and [GPL-3.0-only licence](pro/LICENSE). Follow the [build instructions](pro/README.md) for Windows x64. The [validation record](docs/validation.md#pro) explains the scope of the tests and open questions.
 
 ## Authorship and citation
 

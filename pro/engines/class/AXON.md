@@ -1,0 +1,7 @@
+# CLASS 3.3.4 · Adaptación AXON del 20 de diciembre de 2026
+
+Código de [CLASS](https://github.com/lesgourg/class_public/tree/v3.3.4), de Julien Lesgourgues, Thomas Tram, Nils Schoeneberg y colaboradores. Se conservan README.md, COPYING.LESSER, COPYING y las atribuciones de los componentes externos. Esta parte se distribuye bajo LGPLv3. La licencia GPL-3.0-only del código propio de AXON no reemplaza las licencias de terceros.
+
+Esta carpeta contiene los fuentes usados para axon_class.exe. La entrada main/class.c se adaptó al intercambio de observables por entrada y salida estándar. Se utiliza un proceso aislado por cosmología. El cálculo de crecimiento obtiene sigma(8/h,z) en 0, 0,066 y 0,068. Los cambios de compatibilidad Windows afectan a include/win.h, include/libgen.h, tools/growTable.c, tools/quadrature.c, tools/hyperspherical.c, tools/arrays.c y external/HyRec2020/history.c. Se recuperó include/arrays.h de la etiqueta oficial. Se omitieron ejemplos e interfaces auxiliares no usados.
+
+Para recompilar en Windows x64, abre una consola de desarrollo x64 de Visual Studio con MSVC y Windows SDK y ejecuta build.bat desde una copia limpia de la carpeta. Se probó con Visual Studio 18 Community. Los ficheros c.rsp y cpp.rsp especifican las unidades de compilación. AXON espera axon_class.exe en esta carpeta y carga los datos de external desde aquí. No se necesita Visual Studio para utilizar el ejecutable incluido.

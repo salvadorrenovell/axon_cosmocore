@@ -1,0 +1,38 @@
+# AXON CosmoCore Pro · 2.7.0.dev1
+
+[Español](README.es.md) · [Validation](VALIDATION.md) · [Release notes](CHANGELOG.md) · [GPL-3.0-only](LICENSE)
+
+Fit distance measurements and inspect posterior distributions in a Windows desktop workspace. **Start without a catalogue** by computing a theoretical CMB spectrum. You can then import observations and decide which parameters the data can constrain.
+
+| Workspace | First action | Output |
+|---|---|---|
+| Lite | Choose a model, CAMB or CLASS, and a data selection | H(z), samples, diagnostics and reports |
+| Precision | Configure the external Planck products and the joint design | Blockwise HDF5 chain, run metadata and restart state |
+| Experiments | Open a directory of completed runs | Comparisons and replica diagnostics |
+
+## Run from source on Windows x64
+
+Use **Python 3.13 x64** and the **x64 Native Tools Command Prompt for Visual Studio** with the C++ workload and Windows SDK. Start in this `pro` directory. Keep this environment separate from the prototype at repository root.
+
+~~~bat
+py -3.13 -m venv .venv
+.venv\Scripts\python.exe -m pip install -r requirements.lock
+.venv\Scripts\python.exe -m pip check
+.venv\Scripts\python.exe prepare_class.py
+call engines\class\build.bat
+.venv\Scripts\python.exe run_gui.py
+~~~
+
+Stop if a command fails. The preparation step downloads the [classy 3.3.4.0 source archive](https://pypi.org/project/classy/3.3.4.0/#files), verifies its SHA-256 and restores 98 unchanged files. To use a local archive, pass its path to `prepare_class.py`. AXON's [CLASS modifications](engines/class/AXON.md) are already here. The executable is built locally.
+
+**First exercise.** Open Lite → 08 P(k) · CAMB, reset the parameters and calculate the CMB spectra. Export to an empty folder. Inspect the resulting `run.json` and `cmb.csv`. A prediction needs no observational data.
+
+**For observations**, open Lite → Data → Import observations. Supply each measured vector alongside its matching covariance. [File names and source links](axon/data/sources.json) are version-specific. The preview can display an unselected block. Check the inclusion indicator before starting a fit.
+
+**For Precision**, install the optional dependencies with `.venv\Scripts\python.exe -m pip install -r requirements-precision-windows.txt`. Import Pantheon+ and DESI DR1 and configure a directory containing science.json, controls and licensed Planck products. The desktop requests a pause after 15 minutes by default and waits for a saved block. Set zero for no limit. See [the operating guide in Spanish](AXON_Guia_beta_19.md#4-precision).
+
+## Scope and attribution
+
+This development release contains source code. There is no public Windows installer, observation bundle, Planck chain or prebuilt CLASS executable in this directory. The [validation record](VALIDATION.md) distinguishes reproducibility, simulated coverage and convergence.
+
+AXON Pro code © 2026 Salvador Renovell, [GPL-3.0-only](LICENSE). The original prototype retains its [MIT notice](../LICENSE). [CLASS](engines/class/COPYING.LESSER) and other third-party components retain their own terms. Check CAMB's LICENCE.txt for its publication, bug reporting and notice requirements. Cite the exact commit, engine versions, observations and configuration.
