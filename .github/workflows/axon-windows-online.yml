@@ -1,0 +1,67 @@
+name: AXON Pro Windows online installer check
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'pro/installers/*.zip'
+      - '.github/workflows/axon-windows-online.yml'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: axon-windows-online-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build-and-test:
+    runs-on: windows-2022
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13.13'
+          architecture: x64
+      - name: Verify the exact public candidate and extract it
+        shell: pwsh
+        run: |
+          $zip = 'pro/installers/AXON_Pro_2.7.0.dev1_Windows_x64_Online_candidate.zip'
+          if ((Get-FileHash $zip -Algorithm SHA256).Hash.ToLowerInvariant() -ne 'da1d938503a181d2508c042bd47371f287c4002bdc152287859f10b9b3978c7d') { throw 'Archive hash mismatch' }
+          Expand-Archive $zip "$env:RUNNER_TEMP/AXONPreview"
+      - name: Install only the pinned desktop wheels
+        shell: pwsh
+        run: |
+          Set-Location "$env:RUNNER_TEMP/AXONPreview/src"
+          python -m venv .venv
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          .venv/Scripts/python.exe -m pip --isolated install --index-url https://pypi.org/simple --no-deps --only-binary=:all: --require-hashes -r requirements-desktop-hashed.lock
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          .venv/Scripts/python.exe -m pip check
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+      - name: Build the local setup and run original desktop self-test
+        shell: pwsh
+        run: |
+          Set-Location "$env:RUNNER_TEMP/AXONPreview/src"
+          $out = "$env:RUNNER_TEMP/AXONPreview/Local-Setup"
+          New-Item -ItemType Directory -Path $out | Out-Null
+          .venv/Scripts/python.exe make_setup17.py $out
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          if (!(Test-Path "$out/AXON-Setup.exe")) { throw 'Setup missing' }
+      - name: Exercise all seven installer languages and install/uninstall
+        shell: pwsh
+        run: |
+          $setup = "$env:RUNNER_TEMP/AXONPreview/Local-Setup/AXON-Setup.exe"
+          $p = Start-Process $setup -ArgumentList '--check-ui' -PassThru -Wait
+          if ($p.ExitCode -ne 0) { throw "Installer UI check failed: $($p.ExitCode)" }
+          $sandbox = "$env:RUNNER_TEMP/AXONAcceptance"
+          New-Item -ItemType Directory -Path $sandbox | Out-Null
+          $p = Start-Process $setup -ArgumentList @('--test', ('"' + $sandbox + '"')) -PassThru -Wait
+          if ($p.ExitCode -ne 0) {
+            if (Test-Path "$sandbox/test.log") { Get-Content "$sandbox/test.log" }
+            throw "Installer acceptance test failed: $($p.ExitCode)"
+          }
+          Write-Host "Independent Windows runner: local setup built, desktop self-test, UI and isolated installation/uninstallation passed."
