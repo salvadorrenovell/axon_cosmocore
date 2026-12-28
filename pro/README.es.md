@@ -10,6 +10,10 @@ AXON permite explorar modelos cosmológicos, ajustar observaciones y revisar la 
 | Precision | Combinar las observaciones configuradas, guardar por bloques y reanudar |
 | Experimentos | Comparar ejecuciones compatibles y diagnosticar réplicas |
 
+## Instalador en línea para Windows x64 (candidato)
+
+[Descargar el instalador en línea](installers/AXON_Pro_2.7.0.dev1_Windows_x64_Online_candidate.zip) (8,3 MiB). Extrae todos los archivos en una ruta corta y nueva y ejecuta `Install-AXON.cmd`. Descarga las 36 dependencias fijadas desde PyPI, verifica SHA-256, genera el instalador gráfico local con los scripts originales y ejecuta la autoprueba antes de abrirlo. No redistribuye los binarios del entorno Python/Qt ya empaquetados. Requiere internet durante la primera instalación (unos 256 MiB de ruedas, más Python 3.13 x64 si falta). Incluye el ejecutable de CLASS junto a sus fuentes y licencias correspondientes. **Aún no se ha verificado la ejecución de este candidato en un Windows independiente.** [Notas e integridad](installers/README.md).
+
 <a id="instalar"></a>
 ## Instalación desde el código fuente
 
@@ -32,6 +36,6 @@ Para ajustar datos, usa [la guía de observaciones](docs/guide.es.md#datos). Los
 
 ## Alcance
 
-La publicación incluye código fuente. El instalador privado, los catálogos, las cadenas y el ejecutable de CLASS quedan fuera. Consulta [qué se ha comprobado](VALIDATION.md#es) antes de interpretar una cadena.
+La publicación incluye código fuente y un instalador en línea candidato. El instalador autónomo original permanece privado. Los catálogos y las cadenas quedan fuera; el candidato en línea incorpora el ejecutable de CLASS con sus fuentes correspondientes. Consulta [qué se ha comprobado](VALIDATION.md#es) antes de interpretar una cadena.
 
 Código de AXON Pro © 2026 Salvador Renovell con [GPL-3.0-only](LICENSE). Se conserva el [aviso MIT del prototipo](../LICENSE). [CLASS](engines/class/COPYING.LESSER) y cada componente externo mantienen sus condiciones. Consulta las condiciones de publicación, notificación de errores y conservación de avisos de CAMB en LICENCE.txt. Al citar resultados, incluye el commit, los motores, los datos y la configuración.

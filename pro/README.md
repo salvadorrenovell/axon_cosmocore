@@ -10,6 +10,10 @@ Fit distance measurements and inspect posterior distributions in a Windows deskt
 | Precision | Configure the external Planck products and the joint design | Blockwise HDF5 chain, run metadata and restart state |
 | Experiments | Open a directory of completed runs | Comparisons and replica diagnostics |
 
+## Windows x64 online installer (preview)
+
+[Download the online installer candidate](installers/AXON_Pro_2.7.0.dev1_Windows_x64_Online_candidate.zip) (8.3 MiB). Extract every file into a new short path and run `Install-AXON.cmd`. Downloads 36 version-pinned wheels from PyPI, checks SHA-256, builds the local graphical AXON setup with the original build scripts and runs the original desktop self-test before opening setup. No prebundled third-party Python/Qt runtime is distributed. Internet access is required on first installation (~256 MiB of wheels, plus Python 3.13 x64 if needed). The application and CLASS sources and the corresponding CLASS binary are included under their respective licences. **Independent Windows execution of this online candidate has not yet been verified.** [Installer notes and integrity](installers/README.md).
+
 <a id="install"></a>
 ## Run from source on Windows x64
 
@@ -36,6 +40,6 @@ Stop if a command fails. The preparation step downloads the [classy 3.3.4.0 sour
 
 ## Scope and attribution
 
-This development release contains source code. There is no public Windows installer, observation bundle, Planck chain or prebuilt CLASS executable in this directory. The [validation record](VALIDATION.md) distinguishes reproducibility, simulated coverage and convergence.
+This development release contains source code and an online Windows installer candidate. The original offline installer remains private. No observation bundle or Planck chains are included; the online candidate includes the CLASS binary with its corresponding source. The [validation record](VALIDATION.md) distinguishes reproducibility, simulated coverage and convergence.
 
 AXON Pro code © 2026 Salvador Renovell, [GPL-3.0-only](LICENSE). The [prototype licence](../LICENSE) applies separately to the original code at repository root. [CLASS](engines/class/COPYING.LESSER) and other third-party components retain their own terms. Check CAMB's LICENCE.txt for its publication, bug reporting and notice requirements. Cite the exact commit, engine versions, observations and configuration.
